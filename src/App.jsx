@@ -2301,6 +2301,16 @@ export default function App() {
             <span>
               Ravi Mahar (M.Sc. CS, B.Sc. PCM) — Basic Computer Instructor
             </span>
+            <span>
+              <a
+                href="https://shivira.ravimahar.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline"
+              >
+                Shivira Panchang 2026-27
+              </a>
+            </span>
           </div>
           <div>
             Government Senior Secondary School, Kikarwali 60RB (Rajasthan)
